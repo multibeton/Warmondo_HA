@@ -11,7 +11,7 @@ blueprint:
     dieser Home-Assistant-Installation.
   domain: automation
   author: MULTIBETON GmbH
-  source_url: https://github.com/Bjoern-Harrenberger/Warmondo_HA/blob/master/blueprints/automation/multibeton/warmondo_stoermeldung.yaml
+  source_url: https://github.com/multibeton/Warmondo_HA/blob/master/blueprints/automation/multibeton/warmondo_stoermeldung.yaml
   homeassistant:
     min_version: "2024.10.0"
   input:

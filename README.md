@@ -1,7 +1,7 @@
 # Warmondo Wärmepumpe für Home Assistant
 
 [![HACS](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://github.com/hacs/integration)
-[![Version](https://img.shields.io/github/v/release/Bjoern-Harrenberger/Warmondo_HA)](https://github.com/Bjoern-Harrenberger/Warmondo_HA/releases)
+[![Version](https://img.shields.io/github/v/release/multibeton/Warmondo_HA)](https://github.com/multibeton/Warmondo_HA/releases)
 
 Bindet **Warmondo**-Wärmepumpen der **MULTIBETON GmbH** in Home Assistant ein.
 Alle Werte der Anlage erscheinen in Home Assistant, die wichtigsten
@@ -47,7 +47,7 @@ Einzelgerät und als Kaskade mit bis zu acht Geräten.
 
 ### Über HACS (empfohlen)
 
-[![In HACS öffnen](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Bjoern-Harrenberger&repository=Warmondo_HA&category=integration)
+[![In HACS öffnen](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=multibeton&repository=Warmondo_HA&category=integration)
 
 1. In HACS nach **Warmondo Wärmepumpe** suchen – oder auf den Knopf oben klicken, der
    die Seite direkt öffnet.
@@ -59,7 +59,7 @@ Updates bietet HACS danach von selbst an.
 ### Von Hand
 
 Den Ordner `custom_components/multibeton` aus der
-[aktuellen Version](https://github.com/Bjoern-Harrenberger/Warmondo_HA/releases)
+[aktuellen Version](https://github.com/multibeton/Warmondo_HA/releases)
 nach `config/custom_components/multibeton` kopieren, zum Beispiel über das
 Add-on *Samba share*, und Home Assistant neu starten.
 
@@ -191,7 +191,7 @@ sie auftritt. Sie verschwindet, sobald die Störung behoben ist.
 Für eine **Nachricht aufs Handy** liegt eine fertige Vorlage bei. Dazu muss
 die Home-Assistant-App auf dem Handy installiert und angemeldet sein.
 
-[![Vorlage importieren](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FBjoern-Harrenberger%2FWarmondo_HA%2Fblob%2Fmaster%2Fblueprints%2Fautomation%2Fmultibeton%2Fwarmondo_stoermeldung.yaml)
+[![Vorlage importieren](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2Fmultibeton%2FWarmondo_HA%2Fblob%2Fmaster%2Fblueprints%2Fautomation%2Fmultibeton%2Fwarmondo_stoermeldung.yaml)
 
 1. Auf den Knopf klicken und die Vorlage importieren.
 2. *Automatisierung aus Vorlage erstellen*, das Handy auswählen,
@@ -259,7 +259,7 @@ Diagnosedaten herunterladen* und die Datei an
 [waermepumpe@multibeton.de](mailto:waermepumpe@multibeton.de) senden.
 
 Fehler in der Integration können Sie auch direkt als
-[Issue auf GitHub](https://github.com/Bjoern-Harrenberger/Warmondo_HA/issues)
+[Issue auf GitHub](https://github.com/multibeton/Warmondo_HA/issues)
 melden.
 
 ---

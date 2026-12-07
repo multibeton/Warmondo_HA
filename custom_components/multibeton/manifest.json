@@ -16,12 +16,12 @@
     "frontend",
     "http"
   ],
-  "documentation": "https://github.com/Bjoern-Harrenberger/Warmondo_HA",
+  "documentation": "https://github.com/multibeton/Warmondo_HA",
   "integration_type": "device",
   "iot_class": "local_polling",
-  "issue_tracker": "https://github.com/Bjoern-Harrenberger/Warmondo_HA/issues",
+  "issue_tracker": "https://github.com/multibeton/Warmondo_HA/issues",
   "requirements": [
     "modbus-connection[tmodbus]>=4.8.1,<5"
   ],
-  "version": "1.2.1"
+  "version": "1.2.2"
 }

@@ -21,7 +21,7 @@ PRODUCT_LINE: Final = "Warmondo"
 SUPPORT_ADDRESS: Final = "MULTIBETON GmbH, Heuserweg 23, 53842 Troisdorf"
 SUPPORT_PHONE: Final = "+49 2241 252000"
 SUPPORT_EMAIL: Final = "waermepumpe@multibeton.de"
-DOCUMENTATION_URL: Final = "https://github.com/Bjoern-Harrenberger/Warmondo_HA"
+DOCUMENTATION_URL: Final = "https://github.com/multibeton/Warmondo_HA"
 
 ATTRIBUTION = f"Data provided by the {PRODUCT_LINE} heat pump via Modbus"
 

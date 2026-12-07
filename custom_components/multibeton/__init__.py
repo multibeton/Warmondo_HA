@@ -3,7 +3,7 @@
 Talks to the controller over Modbus.
 
 For more details about this integration, please refer to
-https://github.com/Bjoern-Harrenberger/Warmondo_HA
+https://github.com/multibeton/Warmondo_HA
 """
 
 from __future__ import annotations

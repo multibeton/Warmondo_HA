@@ -1010,7 +1010,7 @@ if (!window.customStrategies.some((s) => s.type === "warmondo")) {
     name: "Warmondo Wärmepumpe",
     description:
       "Fertiges Dashboard für Warmondo-Wärmepumpen: Überblick, Kennlinien, Zusatzheizung, Hydraulik, Module und Verlauf.",
-    documentationURL: "https://github.com/Bjoern-Harrenberger/Warmondo_HA#dashboard",
+    documentationURL: "https://github.com/multibeton/Warmondo_HA#dashboard",
   });
 }
 
